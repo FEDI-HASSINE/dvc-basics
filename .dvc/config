@@ -1,4 +1,6 @@
 [core]
-    remote = storage
+    remote = mon_remote
 ['remote "storage"']
     url = gdrive://1hZa6sV-hrfDqhYEgWDGBlIZa3Y8-D4ep
+['remote "mon_remote"']
+    url = C:\Users\DELL\OneDrive\Desktop\DVC_Local_Cloud
