@@ -1,0 +1,4 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = gdrive://1hZa6sV-hrfDqhYEgWDGBlIZa3Y8-D4ep
